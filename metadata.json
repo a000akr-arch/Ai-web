@@ -1,0 +1,6 @@
+{
+  "name": "Babe AI Automation",
+  "description": "High-performance AI automation assistant with professional Indian voice interface and smart triggers.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
